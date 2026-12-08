@@ -1,0 +1,7 @@
+Assalomu alaykum. Mening mavzum Selenium asosida avtomatlashtirilgan test loyihasi. SauceDemo saytining login, savat, saralash va buyurtma funksiyalari uchun 10 ta test yozilgan. Pytest testlarni bajaradi, Selenium brauzerni boshqaradi. GitHub versiyalar va Actions orqali testlarni boshqarishga xizmat qiladi. Himoyada haqiqiy HTML hisobotni ko‘rsataman.
+
+Savol: Assert nima? Javob: Kutilgan shartni tekshiradi.
+Savol: Fixture nima? Javob: Test muhitini tayyorlaydi va tozalaydi.
+Savol: Branch nima? Javob: Mustaqil o‘zgarishlar yo‘nalishi.
+Savol: FAIL har doim bugmi? Javob: Yo‘q, muhit yoki test kodi ham sabab bo‘lishi mumkin.
+Savol: Nega Selenium? Javob: Python bilan brauzer testlarini yozish imkonini beradi.

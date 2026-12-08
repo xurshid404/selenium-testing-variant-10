@@ -1,0 +1,11 @@
+﻿ID,Ssenariy,Kutilgan natija,Haqiqiy natija,Holat
+01,To‘g‘ri login,Inventar sahifasi,,Bajarilmagan
+02,Noto‘g‘ri parol,Mos kelmaslik xabari,,Bajarilmagan
+03,Bo‘sh login,Username is required,,Bajarilmagan
+04,Bo‘sh parol,Password is required,,Bajarilmagan
+05,Bloklangan hisob,Locked out xabari,,Bajarilmagan
+06,Savatga qo‘shish,Backpack savatda,,Bajarilmagan
+07,Savatdan o‘chirish,Savat bo‘sh,,Bajarilmagan
+08,Narxni saralash,Narxlar o‘sish tartibida,,Bajarilmagan
+09,Buyurtma,Tasdiqlash xabari,,Bajarilmagan
+10,Logout,Login sahifasi,,Bajarilmagan
